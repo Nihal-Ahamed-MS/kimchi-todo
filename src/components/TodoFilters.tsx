@@ -13,16 +13,16 @@ export function TodoFilters({ filter, onFilterChange }: TodoFiltersProps) {
   ];
 
   return (
-    <div className="flex gap-2" role="group" aria-label="Filter todos">
+    <div className="flex gap-1" role="group" aria-label="Filter todos">
       {filters.map(({ key, label }) => (
         <button
           key={key}
           onClick={() => onFilterChange(key)}
           aria-pressed={filter === key}
-          className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+          className={`px-3 py-1.5 rounded-full text-sm font-normal transition-colors ${
             filter === key
-              ? 'bg-blue-500 text-white'
-              : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
+              ? 'bg-blue-600 text-white'
+              : 'text-gray-500 hover:text-gray-700 hover:bg-gray-100'
           }`}
         >
           {label}

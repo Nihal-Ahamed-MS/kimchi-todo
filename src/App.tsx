@@ -64,22 +64,22 @@ export default function App() {
   );
 
   return (
-    <div className="min-h-screen bg-gray-100 py-8 px-4">
-      <div className="max-w-lg mx-auto">
-        <h1 className="text-3xl font-bold text-gray-800 mb-6 text-center">
+    <div className="min-h-screen bg-stone-50 py-16 px-4">
+      <div className="max-w-xl mx-auto">
+        <h1 className="text-2xl font-semibold text-gray-800 mb-10 text-center tracking-tight">
           Todo App
         </h1>
-        <div className="bg-white rounded-xl shadow-lg p-6">
+        <div className="bg-white border border-gray-200 shadow-sm p-8">
           <TodoForm onAdd={addTodo} />
           <TodoFilters filter={filter} onFilterChange={setFilter} />
-          <div className="my-4">
+          <div className="mt-6">
             <TodoList
               todos={filteredTodos}
               onToggle={toggleTodo}
               onDelete={deleteTodo}
             />
           </div>
-          <div className="pt-4 border-t border-gray-200">
+          <div className="mt-8 pt-6 border-t border-gray-200">
             <TodoStats
               activeCount={activeCount}
               hasCompleted={hasCompleted}

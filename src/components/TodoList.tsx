@@ -10,8 +10,8 @@ interface TodoListProps {
 export function TodoList({ todos, onToggle, onDelete }: TodoListProps) {
   if (todos.length === 0) {
     return (
-      <div className="text-center py-12 text-gray-500">
-        <p className="text-lg">No todos yet. Add one above to get started!</p>
+      <div className="text-center py-12 text-gray-400">
+        <p className="text-sm">No todos yet. Add one above to get started.</p>
       </div>
     );
   }
